@@ -1,1 +1,1 @@
-# ai-stdudy
+# ai-study
